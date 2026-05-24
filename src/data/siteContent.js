@@ -1,3 +1,12 @@
+import aboutFutureImage from '../assets/school/about-future.jpg'
+import aboutTeachingImage from '../assets/school/about-teaching.jpg'
+import galleryAthleticsImage from '../assets/school/gallery-athletics.jpg'
+import galleryCollaborativeImage from '../assets/school/gallery-collaborative.jpg'
+import galleryLibraryImage from '../assets/school/gallery-library.jpg'
+import galleryPerformingArtsImage from '../assets/school/gallery-performing-arts.jpg'
+import galleryScienceImage from '../assets/school/gallery-science.jpg'
+import heroCampusImage from '../assets/school/hero-campus.jpg'
+
 export const schoolInfo = {
   name: 'Northfield International School',
   address: '18 Kingsley Crescent, Rosebank, Johannesburg',
@@ -34,8 +43,7 @@ export const aboutCards = [
     title: 'A serene campus designed for focus',
     description:
       'Purpose-built learning spaces, landscaped courtyards, and carefully managed routines create a calm environment where students can do their best work.',
-    image:
-      'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=80',
+    image: heroCampusImage,
     alt: 'Students walking across a modern school campus',
   },
   {
@@ -43,8 +51,7 @@ export const aboutCards = [
     title: 'Warm, ambitious classroom culture',
     description:
       'Teachers combine strong subject mastery with attentive mentoring, ensuring students feel known, challenged, and consistently supported.',
-    image:
-      'https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80',
+    image: aboutTeachingImage,
     alt: 'Teacher leading a thoughtful classroom discussion',
   },
   {
@@ -52,8 +59,7 @@ export const aboutCards = [
     title: 'Guidance that opens doors',
     description:
       'University counseling, leadership coaching, and enrichment pathways help learners move confidently toward prestigious global opportunities.',
-    image:
-      'https://images.unsplash.com/photo-1523240798132-8757214e76cd?auto=format&fit=crop&w=900&q=80',
+    image: aboutFutureImage,
     alt: 'Students collaborating in an academic setting',
   },
 ]
@@ -157,37 +163,37 @@ export const galleryImages = [
   {
     title: 'Senior Library',
     caption: 'Quiet reading zones and guided research support independent scholarship.',
-    src: 'https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=900&q=80',
+    src: galleryLibraryImage,
     alt: 'Modern school library interior',
   },
   {
     title: 'Science Wing',
     caption: 'Students explore advanced lab work in carefully supervised facilities.',
-    src: 'https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=900&q=80',
+    src: galleryScienceImage,
     alt: 'Students working in a science laboratory',
   },
   {
     title: 'Campus Courtyard',
     caption: 'Landscaped gathering spaces create a calm rhythm between lessons.',
-    src: 'https://images.unsplash.com/photo-1519452635265-7b1fbfd1e4f0?auto=format&fit=crop&w=900&q=80',
+    src: heroCampusImage,
     alt: 'Open school courtyard with students',
   },
   {
     title: 'Performing Arts',
     caption: 'Creative expression is treated with the same seriousness as academics.',
-    src: 'https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=900&q=80',
+    src: galleryPerformingArtsImage,
     alt: 'Students rehearsing on a stage',
   },
   {
     title: 'Athletics Programme',
     caption: 'Competitive sport and wellness programs develop resilience and teamwork.',
-    src: 'https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=900&q=80',
+    src: galleryAthleticsImage,
     alt: 'Students training on a sports field',
   },
   {
     title: 'Collaborative Learning',
     caption: 'Seminar-style classrooms encourage thoughtful dialogue and leadership.',
-    src: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80',
+    src: galleryCollaborativeImage,
     alt: 'Students collaborating around a table',
   },
 ]

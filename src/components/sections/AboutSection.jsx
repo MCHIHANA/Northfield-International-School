@@ -93,8 +93,8 @@ function AboutSection({ aboutCards, schoolInfo }) {
                   <Sparkles className="h-5 w-5" />
                 </div>
                 <blockquote className="text-2xl font-medium leading-tight text-brand-navy sm:text-[1.85rem]">
-                  “Students are challenged to aim high and supported to grow
-                  with confidence.”
+                  "Students are challenged to aim high and supported to grow
+                  with confidence."
                 </blockquote>
                 <div className="flex items-center gap-3 text-sm text-brand-slate">
                   <Landmark className="h-4 w-4 text-brand-gold" />

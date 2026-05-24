@@ -1,4 +1,5 @@
 import { CalendarRange, CircleCheckBig, MapPinned } from 'lucide-react'
+import heroCampusImage from '../../assets/school/hero-campus.jpg'
 import ButtonLink from '../ui/ButtonLink'
 import Reveal from '../ui/Reveal'
 
@@ -10,7 +11,7 @@ function AdmissionsSection({ highlights }) {
           <div className="relative overflow-hidden rounded-[36px] bg-brand-navy px-6 py-8 text-white shadow-card sm:px-10 sm:py-12 lg:px-14 lg:py-14">
             <div className="absolute inset-0">
               <img
-                src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1800&q=80"
+                src={heroCampusImage}
                 alt="Students walking through campus"
                 className="h-full w-full object-cover opacity-16"
               />
@@ -23,12 +24,12 @@ function AdmissionsSection({ highlights }) {
                   Admissions Open for 2026
                 </span>
                 <h2 className="mt-6 text-3xl font-semibold leading-tight text-white sm:text-4xl lg:text-[3rem]">
-                  Begin your child’s next chapter with clarity, confidence, and
+                  Begin your child's next chapter with clarity, confidence, and
                   expert guidance.
                 </h2>
                 <p className="mt-5 max-w-xl text-base leading-8 text-white/78">
                   Schedule a private tour, meet our admissions team, and explore
-                  the pathways that align with your child’s ambitions and
+                  the pathways that align with your child's ambitions and
                   strengths.
                 </p>
                 <div className="mt-8 flex flex-col gap-4 sm:flex-row">
